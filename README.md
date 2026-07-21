@@ -26,3 +26,7 @@ Developing robust autonomous driving systems requires the iterative evaluation o
   <tr>
   
 </table>
+
+## Installation
+
+To install the Engineering UI, please follow the instructions in [backend](https://github.com/Ergosign/automotive-hmi-application-backend) and [frontend](https://github.com/Ergosign/automotive-hmi-application-frontend) repository.

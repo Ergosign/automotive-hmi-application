@@ -1,0 +1,6 @@
+[submodule "automotive-hmi-application-backend"]
+	path = automotive-hmi-application-backend
+	url = git@github.com:Ergosign/automotive-hmi-application-backend.git
+[submodule "automotive-hmi-application-frontend"]
+	path = automotive-hmi-application-frontend
+	url = git@github.com:Ergosign/automotive-hmi-application-frontend.git
